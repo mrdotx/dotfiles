@@ -61,6 +61,7 @@ cfitsio
 chromaprint
 cifs-utils
 cinfo
+cjson
 clang
 clang-libs
 clucene
@@ -405,6 +406,7 @@ libraw
 libraw1394
 libreoffice-fresh
 librevenge
+librist
 librsvg
 libsamplerate
 libsasl
@@ -542,6 +544,7 @@ make
 man-db
 man-pages
 mariadb-libs
+mbedtls3
 mc
 md4c
 mesa
