@@ -1,5 +1,6 @@
 ENTRY "-HOME-" URL "/home/klassiker"
 ENTRY "m625q" URL "/sftp://m625q/home/klassiker"
+ENTRY "m625q-b" URL "/sftp://m625q-b/home/klassiker"
 ENTRY "m75q" URL "/sftp://m75q/home/klassiker"
 ENTRY "t14" URL "/sftp://t14/home/klassiker"
 ENTRY "g54" URL "/ftp://g54:2121"
