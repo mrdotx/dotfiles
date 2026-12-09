@@ -778,7 +778,6 @@ util-linux-libs
 v4l-utils
 vapoursynth
 ventoy-bin
-verdict
 vid.stab
 virtualbox
 virtualbox-guest-iso
