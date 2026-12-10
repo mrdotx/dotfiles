@@ -1,7 +1,7 @@
 " path:   /home/klassiker/Projects/repos/dotfiles/.config/nvim/init/plugins/vim-which-key.vim
 " author: klassiker [mrdotx]
 " url:    https://github.com/mrdotx/dotfiles
-" date:   2026-10-26T05:50:27+0100
+" date:   2026-12-10T05:45:46+0100
 
 set timeoutlen=500                  " by default timeoutlen is 1000 ms
 
@@ -37,6 +37,7 @@ let g:main_dict={
     \ ';': 'netrw file explorer',
     \ '''': {
         \ 'name': '+remote',
+        \ 'b': 'm625q-b',
         \ 'd': 'm75q',
         \ 'm': 'm625q',
         \ 'n': 't14',
