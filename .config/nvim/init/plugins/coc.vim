@@ -1,7 +1,7 @@
 " path:   /home/klassiker/Projects/repos/dotfiles/.config/nvim/init/plugins/coc.vim
 " author: klassiker [mrdotx]
 " url:    https://github.com/mrdotx/dotfiles
-" date:   2026-07-17T02:28:57+0200
+" date:   2026-12-11T05:32:16+0100
 
 " May need for Vim (not Neovim) since coc.nvim calculates byte offset by count
 " utf-8 byte sequence
@@ -165,12 +165,3 @@ nnoremap <silent><nowait> <localleader>p  :<C-u>CocListResume<CR>
 " toggle inlay hints
 xmap <silent> <localleader>h :CocCommand document.toggleInlayHint<CR>
 nmap <silent> <localleader>h :CocCommand document.toggleInlayHint<CR>
-
-" multiple cursor session
-nmap <expr> <silent> <c-c> <sid>select_current_word()
-function! s:select_current_word()
-    if !get(g:, 'coc_cursors_activated', 0)
-        return "\<Plug>(coc-cursors-word)"
-    endif
-    return "*\<Plug>(coc-cursors-word):nohlsearch\<cr>"
-endfunc
