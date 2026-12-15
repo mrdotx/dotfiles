@@ -406,6 +406,7 @@ libraw
 libraw1394
 libreoffice-fresh
 librevenge
+librice
 librist
 librsvg
 libsamplerate
