@@ -1,7 +1,7 @@
 # path:   /home/klassiker/Projects/repos/dotfiles/.config/yt-dlp/config
 # author: klassiker [mrdotx]
 # url:    https://github.com/mrdotx/dotfiles
-# date:   2026-07-17T02:37:04+0200
+# date:   2026-12-16T06:24:00+0100
 
 # general
 --ignore-errors
@@ -18,4 +18,5 @@
 --output "~/Downloads/%(creator,uploader|NA)s - %(title,id|NA)s [%(release_date,upload_date,epoch|NA)s].%(ext)s"
 --no-overwrites
 --continue
+--cookies-from-browser firefox
 --cache-dir "~/Downloads/yt-dlp"
